@@ -92,6 +92,24 @@ GET /api/v1/hotels/top-rated?city=Goa&limit=3
 
 Available cities: Mumbai, Delhi, Bangalore, Goa, Jaipur
 
+## Testing the APIs Locally
+
+### Health Check
+curl -X GET "http://localhost:8000/health"
+
+### Search Hotels
+curl -X GET "http://localhost:8000/api/v1/hotels/search?city=Mumbai&checkin=2026-05-20&checkout=2026-05-22&guests=2"
+
+### Search Hotels with Filters
+curl -X GET "http://localhost:8000/api/v1/hotels/search?city=Goa&checkin=2026-05-20&checkout=2026-05-22&guests=2&min_price=1000&max_price=20000&star_rating=5"
+
+### Get Hotel by ID
+curl -X GET "http://localhost:8000/api/v1/hotels/1001"
+
+### Get Top Rated Hotels
+curl -X GET "http://localhost:8000/api/v1/hotels/top-rated?city=Goa&limit=3"
+
+
 ## Environment Variables
 
 | Variable | Default | Description |
